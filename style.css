@@ -1,0 +1,197 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Figtree", sans-serif;
+    transition: all .3s ease-in-out;
+}
+
+body{
+    background-color: #BCF2F6;
+    color: white;
+}
+
+.container-header{
+    width: 208vh;
+    position: fixed;
+    background-color: #006BFF;
+    padding: 20px;
+}
+
+.container-nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sections-nav ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.sections-nav ul a{
+    text-decoration: none;
+    color: white;
+    border-bottom: 1px solid transparent;
+    transition: border-bottom .5s ease;
+}
+
+.sections-nav ul a:hover{
+    border-bottom: 1px solid white;
+}
+
+.banner{
+    background-image: url(img/camisas-banner.png);
+    height: 90vh;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.btn-buy{
+    position: absolute;
+    top: 526px;
+    left: 1020px;
+    width: 160px;
+    height: 65px;
+    background-color: #FFF100;
+    border: none;
+    border-radius: 13px;
+    font-weight: bold;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.catalago{
+    color: black;
+    text-align: center;
+    display: flex;
+    height: 50vh;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.camisas{
+    display: flex;
+    justify-content: space-around;
+}
+
+.product{
+    background-color: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 13px;
+}
+
+.product:hover{
+    transform: scale(1.1);
+}
+
+.catalago img{
+    width: 173px;
+    height: 160;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+.depoiments{
+    color: black;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    height: 50vh;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.depoim{
+    display: flex;
+    gap: 68px;
+    
+
+}
+
+.depoim .image{
+    height: 48px;
+    width: 48px;
+    background-color: #ccc;
+    border-radius: 50%;
+}
+
+.card-depoim{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    width: 300px;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.title{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.info{
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+    gap: 5px;
+}
+
+.info p{
+    margin: auto 0;
+}
+
+.loc p{
+    position: relative;
+    bottom: 30px;
+    left: 30px;
+}
+
+.contact{
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+flex-direction: column;
+    align-items: center;
+    color: black;
+}
+
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form input{
+    padding: 15px 10px;
+    text-align: start;
+    border: none;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.contact-form textarea{
+    height: 260px;
+    width: 250px;
+    border: none;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.contact-form input:focus{
+    border: none;
+}
+
+.contact-form button{
+    background-color: #FFF100;
+    padding: 10px ;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+
